@@ -1628,12 +1628,12 @@
    "inconnus": {}
   },
   "2026-12-03": {
-   "opaques": 0.0,
-   "transparents": 0.0,
+   "opaques": 18.0,
+   "transparents": 12.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-03T04:41+01:00",
+ "mis_a_jour": "2026-12-03T19:43+01:00",
  "version": 2
 }
