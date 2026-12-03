@@ -1622,12 +1622,18 @@
    "inconnus": {}
   },
   "2026-12-02": {
-   "opaques": 9.0,
-   "transparents": 7.0,
+   "opaques": 12.0,
+   "transparents": 8.0,
+   "non_classees": 0.0,
+   "inconnus": {}
+  },
+  "2026-12-03": {
+   "opaques": 0.0,
+   "transparents": 0.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-02T15:23+01:00",
+ "mis_a_jour": "2026-12-03T04:41+01:00",
  "version": 2
 }
