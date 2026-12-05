@@ -1638,8 +1638,14 @@
    "transparents": 3.0,
    "non_classees": 0.0,
    "inconnus": {}
+  },
+  "2026-12-05": {
+   "opaques": 4.0,
+   "transparents": 2.0,
+   "non_classees": 0.0,
+   "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-05T00:45+01:00",
+ "mis_a_jour": "2026-12-05T14:12+01:00",
  "version": 2
 }
