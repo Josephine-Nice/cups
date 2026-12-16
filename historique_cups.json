@@ -1694,12 +1694,12 @@
    "inconnus": {}
   },
   "2026-12-16": {
-   "opaques": 6.0,
-   "transparents": 8.0,
+   "opaques": 8.0,
+   "transparents": 9.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-16T16:17+01:00",
+ "mis_a_jour": "2026-12-17T00:23+01:00",
  "version": 2
 }
