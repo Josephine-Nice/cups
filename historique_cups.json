@@ -1700,12 +1700,12 @@
    "inconnus": {}
   },
   "2026-12-17": {
-   "opaques": 8.0,
-   "transparents": 0.0,
+   "opaques": 20.0,
+   "transparents": 2.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-17T11:53+01:00",
+ "mis_a_jour": "2026-12-17T22:05+01:00",
  "version": 2
 }
