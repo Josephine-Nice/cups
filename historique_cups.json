@@ -1706,12 +1706,12 @@
    "inconnus": {}
   },
   "2026-12-18": {
-   "opaques": 0.0,
-   "transparents": 0.0,
+   "opaques": 13.0,
+   "transparents": 6.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-18T11:28+01:00",
+ "mis_a_jour": "2026-12-18T22:01+01:00",
  "version": 2
 }
