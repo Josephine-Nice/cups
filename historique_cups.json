@@ -1724,12 +1724,12 @@
    "inconnus": {}
   },
   "2026-12-22": {
-   "opaques": 7.0,
-   "transparents": 2.0,
+   "opaques": 31.0,
+   "transparents": 5.0,
    "non_classees": 0.0,
    "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-22T12:23+01:00",
+ "mis_a_jour": "2026-12-22T22:51+01:00",
  "version": 2
 }
