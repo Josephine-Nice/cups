@@ -1728,8 +1728,14 @@
    "transparents": 5.0,
    "non_classees": 0.0,
    "inconnus": {}
+  },
+  "2026-12-23": {
+   "opaques": 4.0,
+   "transparents": 1.0,
+   "non_classees": 0.0,
+   "inconnus": {}
   }
  },
- "mis_a_jour": "2026-12-22T22:51+01:00",
+ "mis_a_jour": "2026-12-23T12:22+01:00",
  "version": 2
 }
